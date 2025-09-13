@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición 3</title>
+</head>
+<body>
+<h2>Petición 3: Lista de todos los cursos</h2>
+<ul>
+    <li th:each="curso : ${cursos}" th:text="${curso}"></li>
+</ul>
+</body>
+</html>

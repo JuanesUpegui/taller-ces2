@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>estadisticas</title>
+</head>
+<body>
+<h1>
+    peticion 2: estadisticas de los cursos de los profesores
+</h1>
+
+<ul>
+    <li>
+    <li>Total de profesores: <span th:text="${conteo}"></span></li>
+    <li>Suma total de cursos: <span th:text="${suma}"></span></li>
+    <li>Promedio de cursos por profesor: <span th:text="${promedio}"></span></li>
+    <li>Mínimo de cursos por profesor: <span th:text="${min}"></span></li>
+    <li>Máximo de cursos por profesor: <span th:text="${max}"></span></li>
+
+    </li>
+</ul>
+
+
+
+
+
+</body>
+</html>
